@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id" translate="no">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TS-Buat Daftar Tamu</title>
+
+<!-- Pengaturan Pratinjau Sosial Media (WhatsApp, FB, IG, TikTok) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TS-Buat Daftar Nama Tamu">
+<meta property="og:site_name" content="TRISAND Undangan Digital">
+<meta property="og:description" content="Buat Daftar Tamu Premium - TRISAND Undangan Digital">
+
+<!-- Link Website Utama Anda -->
+<meta property="og:url" content="https://trisand-udt.github.io/DAFTAR-NAMA-TAMU-TS/">
+<link rel="canonical" href="https://trisand-udt.github.io/DAFTAR-NAMA-TAMU-TS/">
+
+<!-- FORMAT LENGKAP: Menghubungkan langsung ke folder gambar yang sudah Anda upload di GitHub -->
+<meta property="og:image" content="https://trisand-udt.github.io/DAFTAR-NAMA-TAMU-TS/img/trisand-logo.jpg">
+<meta property="og:image:secure_url" content="https://trisand-udt.github.io/DAFTAR-NAMA-TAMU-TS/img/trisand-logo.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Informasi Dasar Google -->
+<meta name="description" content="Buat Daftar Tamu Premium - TRISAND Undangan Digital">
+<meta name="keywords" content="TRISAND Undangan Digital, Semua Undangan Online, Hub No : 628990073730">
+<meta name="robots" content="index, follow">
+
+<!-- Logo Icon Web -->
+<link rel="apple-touch-icon" sizes="180x180" href="img/trisand-logo.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="img/trisand-logo.jpg">
+<link rel="icon" type="image/png" sizes="16x16" href="img/trisand-logo.jpg">
+
+
+    <style>
+        /* --- CORE DESIGN SYSTEM PREMIUM --- */
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --accent-glow: rgba(37, 99, 235, 0.2);
+            --success: #059669;
+            --danger: #dc2626;
+            --bg-page: #f1f5f9;
+            --bg-card: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #475569;
+            --border-tegas: #475569; /* Warna border kolom diperjelas */
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            margin: 0;
+            padding: 16px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 640px;
+            background: var(--bg-card);
+            padding: 35px 24px;
+            border-radius: 24px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e2e8f0;
+        }
+
+        .app-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        /* TULISAN EFEK GLOWING & GRADASI */
+        .app-title {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            margin: 0 0 10px 0;
+            background: linear-gradient(135deg, #0b4c6f 0%, #2563eb 50%, #068b74 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 10px rgba(37, 99, 235, 0.15);
+            animation: glow-animation 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow-animation {
+            0% { filter: drop-shadow(0 0 2px rgba(37,99,235,0.1)); }
+            100% { filter: drop-shadow(0 0 8px rgba(37,99,235,0.3)); }
+        }
+
+        .app-subtitle {
+            font-size: 14.5px;
+            color: var(--text-muted);
+            margin: 0;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- GRID TOMBOL UTAMA --- */
+        .template-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 35px;
+        }
+
+        .btn-card {
+            padding: 15px;
+            color: white;
+            font-weight: 700;
+            border-radius: 14px;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-card:hover { transform: translateY(-2px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+        .btn-card:active { transform: translateY(0); }
+        .formal { background-color: #1e3d8f; }
+        .muslim { background-color: #068b74; }
+        .nasrani { background-color: #72428a; }
+        .hindu { background-color: #ff9363; }
+
+        /* --- AREA SEKSI INPUT (DI-PERJELAS) --- */
+        .form-group {
+            margin-bottom: 28px;
+            text-align: left;
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .label-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .desc-blue {
+            font-size: 13px;
+            color: #1d4ed8;
+            margin-bottom: 12px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .box-preview-contoh {
+            font-size: 13px;
+            color: #991b1b;
+            background: #fef2f2;
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+            border: 1.5px dashed #fee2e2;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        /* INPUT BOX SUPER TEGAS & JELAS */
+        .custom-textarea {
+            width: 100%;
+            height: 120px;
+            padding: 14px;
+            border: 2.5px solid var(--border-tegas); /* Border tebal diperjelas */
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 15px;
+            box-sizing: border-box;
+            resize: vertical;
+            outline: none;
+            transition: all 0.25s ease-in-out;
+            color: #0f172a;
+            background-color: #ffffff;
+            font-weight: 500;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Efek Menyala Saat Diklik */
+        .custom-textarea:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-glow), inset 0 2px 4px rgba(0,0,0,0.05);
+            background-color: #ffffff;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <style>
+        /* --- TOMBOL PROSES GENERATE PREMIUM --- */
+        .action-box {
+            text-align: center;
+            margin: 35px 0;
+        }
+        .action-hint {
+            font-size: 14.5px;
+            font-weight: 800;
+            color: #1d4ed8;
+            margin-bottom: 12px;
+        }
+        .action-hint span { color: #dc2626; }
+        
+        .btn-submit-app {
+            background: linear-gradient(135deg, var(--success) 0%, #047857 100%);
+            color: white;
+            font-size: 17px;
+            font-weight: 800;
+            padding: 16px;
+            width: 100%;
+            border: none;
+            border-radius: 14px;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+            transition: all 0.2s ease;
+        }
+        .btn-submit-app:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 6px 20px rgba(5, 150, 105, 0.4); 
+        }
+        .btn-submit-app:active { transform: translateY(0); }
+
+        /* --- DESAIN TABEL ELEGAN --- */
+        .table-card {
+            margin-top: 35px;
+            border: 2px solid #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+        .table-card-header {
+            background: linear-gradient(90deg, #f8fafc 0%, #f1f5f9 100%);
+            padding: 16px;
+            font-weight: 800;
+            font-size: 16px;
+            border-bottom: 2px solid #e2e8f0;
+            color: var(--primary);
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border-bottom: 1px solid #e2e8f0;
+            padding: 14px 10px;
+            font-size: 14px;
+            text-align: center;
+        }
+        th { 
+            background-color: #ffffff; 
+            font-weight: 700; 
+            color: var(--text-muted);
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        /* --- KELOMPOK TOMBOL AKSI DI TABEL --- */
+        .action-group-cells {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            justify-content: center;
+        }
+        .btn-cell {
+            padding: 8px 12px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            min-width: 45px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .btn-cell:active { transform: scale(0.95); }
+        .wa { background-color: #25D366; }
+        .fb { background-color: #1877F2; }
+        .link { background-color: #ffb703; color: #1e293b; }
+        .text { background-color: #0ea5e9; }
+        .del { background-color: var(--danger); }
+        
+        /* --- PETUNJUK & FOOTER --- */
+        .box-instruction {
+            text-align: left;
+            font-size: 13.5px;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin-top: 45px;
+            background: #f8fafc;
+            padding: 22px;
+            border-radius: 16px;
+            border: 2px solid #e2e8f0;
+        }
+        .text-alert-footer {
+            text-align: center;
+            font-weight: 800;
+            color: #1d4ed8;
+            margin-top: 25px;
+            font-size: 14px;
+            line-height: 1.5;
+            background: #eff6ff;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #bfdbfe;
+        }
+        .app-footer {
+            margin-top: 45px;
+            font-size: 14px;
+            color: var(--text-muted);
+            border-top: 2px dashed #cbd5e1;
+            padding-top: 25px;
+            text-align: center;
+        }
+    </style>
+
+<div class="app-container">
+
+    <div class="app-header">
+        <div class="app-title">BUAT DAFTAR TAMU</div>
+        <div class="app-subtitle">Pilih Kata Pengantar Agar Nama Tamu,<br>Link Undangan Otomatis Tercantumkan</div>
+    </div>
+
+    <div class="template-grid">
+        <button id="btn-formal" class="btn-card formal" onclick="pilihTemplate('formal', this)">📄 Formal</button>
+        <button id="btn-muslim" class="btn-card muslim" onclick="pilihTemplate('muslim', this)">📄 Muslim</button>
+        <button id="btn-nasrani" class="btn-card nasrani" onclick="pilihTemplate('nasrani', this)">📄 Nasrani</button>
+        <button id="btn-hindu" class="btn-card hindu" onclick="pilihTemplate('hindu', this)">📄 Hindu</button>
+    </div>
+
+    <div class="form-group">
+        <div class="label-title">👤 Masukan Daftar Nama Tamu</div>
+        <div class="desc-blue">Gunakan Baris Baru <font color="red">(↵)</font> Untuk Memisahkan Daftar Nama Tamu, Buat Baris Kebawah, Tidak Boleh Sejajar..!!</div>
+        <div class="box-preview-contoh">
+Contoh :<br> 
+Bapak Darman & Istri<br>
+Bapak Gobang & Istri<br>
+Ibu Tria & Suami<br>
+Ibu Lina & Suami
+        </div>
+        <textarea id="boxNama" class="custom-textarea" placeholder="Ketik Nama Tamu Disini..." oninput="saringKarakter(this)"></textarea>
+    </div>
+
+    <div class="form-group">
+        <div class="label-title">✉️ Text Kata Pengantar Otomatis</div>
+        <div class="desc-blue">Bila ingin Memasukan Kata Pengantar Khusus, Jangan Hapus Teks *[link] & [Nama]* Fungsinya Untuk Mencantumkan Otomatis Nama Tamu Dan Link Undangan Anda</div>
+        <textarea id="boxPengantar" class="custom-textarea" placeholder="Ketik Kata Pengantar Disini..."></textarea>
+    </div>
+
+    <div class="action-box">
+        <div class="action-hint">Atau Bisa Langsung Klik <span>(Buat Daftar Tamu)</span></div>
+        <button class="btn-submit-app" onclick="bikinDaftarTamu()">Buat Daftar Nama Tamu</button>
+    </div>
+
+    <div class="table-card">
+        <div class="table-card-header">📋 Hasil Daftar Nama Tamu</div>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 10%;">No</th>
+                    <th style="width: 40%;">Nama Tamu</th>
+                    <th style="width: 50%;">Opsi Bagikan</th>
+                </tr>
+            </thead>
+            <tbody id="tempatTabel">
+                <tr><td colspan="3" style="color: #94a3b8; padding: 24px; font-weight: 500;">Belum ada Data. Silakan isi Form di atas.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="box-instruction">
+        <strong>💡 Petunjuk :</strong><br><br>
+        • Klik Tombol <span style="color:#059669; font-weight:bold;">"WA"</span> Untuk Mengirimkan Undangan Ke Kontak Whatsapp Yang Akan Diundang.<br>
+        • Klik Tombol <span style="color:#1877F2; font-weight:bold;">"FB"</span> Untuk Mengirimkan Undangan Ke Beranda Facebook.<br>
+        • Klik Tombol <span style="color:#d97706; font-weight:bold;">"Salin Link"</span> Untuk Menyalin Link Undangan nya Saja, Agar Kata Pengantar Bisa Dibuat Sendiri.<br>
+        • Klik Tombol <span style="color:#0ea5e9; font-weight:bold;">"Salin Teks"</span> Untuk Menyalin Link Undangan, Sekaligus Auto Teks Kata Pengantar.<br>
+        • Klik Tombol <span style="color:#dc2626; font-weight:bold;">"Hapus"</span> Untuk Menghapus Daftar Undangan Yang Sudah Dibuat.
+        
+        <div class="text-alert-footer">
+            Pada Bagian "Masukkan Nama Tamu"<br>
+            Hanya Boleh Memasukan Simbol<br>Dan (&) Koma (,) Titik (.)
+        </div>
+    </div>
+
+    <div class="app-footer">"Sekian Dan Terima Kasih"<br><strong>✨ TRISAND Undangan Digital ✨</strong></div>
+</div>
+
+<script>
+    // Database Kata Pengantar Bawaan
+    const templates = {
+        formal: "Tanpa Mengurangi Rasa Hormat, Perkenankan Kami Mengundang Bapak/Ibu/Saudara/i *[nama]* Untuk Menghadiri Acara Kami...\n\n❝𝐁𝐞𝐫𝐢𝐤𝐮𝐭 𝐥𝐢𝐧𝐤 𝐮𝐧𝐝𝐚𝐧𝐠𝐚𝐧 𝐤𝐚𝐦𝐢❞, Untuk info Lengkap Dari Acara Bisa Klik Link Berikut : \n\n[link]\n\nMerupakan Suatu Kebahagiaan Bagi Kami Apabila Bapak/Ibu/Saudara/i Berkenan Menghadiri Dan Memberikan Do'a Restunya Untuk Keberkahan Acara Kami...\n\n🙏❝𝐌𝐨𝐡𝐨𝐧 𝐌𝐚𝐚𝐟 𝐏𝐞𝐫𝐢𝐡𝐚𝐥 𝐔𝐧𝐝𝐚𝐧𝐠𝐚𝐧 𝐇𝐚𝐧𝐲𝐚 𝐃𝐢 𝐁𝐚𝐠𝐢𝐤𝐚𝐧 𝐌𝐞𝐥𝐚𝐥𝐮𝐢 𝐏𝐞𝐬𝐚𝐧 𝐢𝐧𝐢❞🙏\n\n𝐓𝐞𝐫𝐢𝐦𝐚 𝐊𝐚𝐬𝐢𝐡 𝐁𝐚𝐧𝐲𝐚𝐤 𝐀𝐭𝐚𝐬 𝐏𝐞𝐫𝐡𝐚𝐭𝐢𝐚𝐧𝐧𝐲𝐚 😊",
+        muslim: "❝𝐀𝐬𝐬𝐚𝐥𝐚𝐦𝐮'𝐚𝐥𝐚𝐢𝐤𝐮𝐦 𝐖𝐚𝐫𝐚𝐡𝐦𝐚𝐭𝐮𝐥𝐥𝐚𝐡𝐢 𝐖𝐚𝐛𝐚𝐫𝐚𝐤𝐚𝐭𝐮𝐡❞\n\nDengan Segala Kerendahan Hati Tanpa Mengurangi Rasa Hormat, Dan Dengan Ucapan Syukur Atas Karunia Allah, Merupakan Suatu Kehormatan Dan Kebahagiaan Bagi Kami Apa Bila Bapak/Ibu/Saudara/i *[nama]* Untuk Dapat Berkenan Menghadiri Dan Memberikan Do'a Restunya Untuk Keberkahan Acara Kami...\n\n*Berikut Link Undangan Kami*, Untuk info Lengkap Dari Acara Bisa Klik Link Berikut :\n\n[link]\n\n🙏❝𝐌𝐨𝐡𝐨𝐧 𝐌𝐚𝐚𝐟 𝐏𝐞𝐫𝐢𝐡𝐚𝐥 𝐔𝐧𝐝𝐚𝐧𝐠𝐚𝐧 𝐇𝐚𝐧𝐲𝐚 𝐃𝐢 𝐁𝐚𝐠𝐢𝐤𝐚𝐧 𝐌𝐞𝐥𝐚𝐥𝐮𝐢 𝐏𝐞𝐬𝐚𝐧 𝐢𝐧𝐢❞🙏\n\n*Terima Kasih Banyak Atas Perhatiannya* 😊\n\n❝𝐖𝐚𝐬𝐬𝐚𝐥𝐚𝐦𝐮'𝐚𝐥𝐚𝐢𝐤𝐮𝐦 𝐖𝐚𝐫𝐚𝐡𝐦𝐚𝐭𝐮𝐥𝐥𝐚𝐡𝐢 𝐖𝐚𝐛𝐚𝐫𝐚𝐤𝐚𝐭𝐮𝐡❞",
+        nasrani: "Kepada :\n\n*[nama]*\n\nSalam Sejahtera Bagi Kita Semua. Tuhan Membuat Segala Sesuatu indah Pada Waktunya Dan Mempersatukan Kami Dalam Suatu ikatan Pernikahan Kudus. Semoga Tuhan Memberkati Dalam Mengiringi Pernikahan Kami...\n\nTanpa Mengurangi Rasa Hormat, Perkenankan Kami Mengundang Bapak/Ibu/Saudara/i: Untuk Menghadiri Acara Kami...\n\n*Berikut Link Undangan Kami* :\n\n[link]\n\n\n🙏❝𝐌𝐨𝐡𝐨𝐧 𝐌𝐚𝐚𝐟 𝐏𝐞𝐫𝐢𝐡𝐚𝐥 𝐔𝐧𝐝𝐚𝐧𝐠𝐚𝐧 𝐇𝐚𝐧𝐲𝐚 𝐃𝐢 𝐁𝐚𝐠𝐢𝐤𝐚𝐧 𝐌𝐞𝐥𝐚𝐥𝐮𝐢 𝐏𝐞𝐬𝐚𝐧 𝐢𝐧𝐢❞🙏\n\n❝𝐒𝐞𝐦𝐨𝐠𝐚 𝐊𝐢𝐭𝐚 𝐒𝐞𝐦𝐮𝐚 𝐃𝐢𝐛𝐞𝐫𝐢𝐤𝐚𝐧 𝐊𝐞𝐬𝐞𝐡𝐚𝐭𝐚𝐧 𝐃𝐚𝐧 𝐓𝐞𝐭𝐚𝐩 𝐃𝐢𝐛𝐚𝐰𝐚𝐡 𝐋𝐢𝐧𝐝𝐮𝐧𝐠𝐚𝐧-𝐍𝐲𝐚❞\n\n❝𝐓𝐞𝐫𝐢𝐦𝐚 𝐤𝐚𝐬𝐢𝐡❞",
+        hindu: "Kepada Yth.\n*[nama]*\n\n❝𝐎𝐦 𝐒𝐰𝐚𝐬𝐭𝐢𝐚𝐬𝐭𝐮❞\n\nTanpa Mengurangi Rasa Hormat, Perkenankan Kami Mengundang Bapak/Ibu/Saudara/i, Teman Sekaligus Sahabat, Untuk Menghadiri Acara Pernikahan Kami :\n\n❝𝐁𝐞𝐫𝐢𝐤𝐮𝐭 𝐥𝐢𝐧𝐤 𝐮𝐧𝐝𝐚𝐧𝐠𝐚𝐧 𝐤𝐚𝐦𝐢❞, Untuk info Lengkap Dari Acara Bisa Klik Link Berikut :\n\n[link]\n\n🙏❝𝐌𝐨𝐡𝐨𝐧 𝐌𝐚𝐚𝐟 𝐏𝐞𝐫𝐢𝐡𝐚𝐥 𝐔𝐧𝐝𝐚𝐧𝐠𝐚𝐧 𝐇𝐚𝐧𝐲𝐚 𝐃𝐢 𝐁𝐚𝐠𝐢𝐤𝐚𝐧 𝐌𝐞𝐥𝐚𝐥𝐮𝐢 𝐏𝐞𝐬𝐚𝐧 𝐢𝐧𝐢❞🙏\n\n𝐓𝐞𝐫𝐢𝐦𝐚 𝐊𝐚𝐬𝐢𝐡 𝐁𝐚𝐧𝐲𝐚𝐤 𝐀𝐭𝐚𝐬 𝐏𝐞𝐫𝐡𝐚𝐭𝐢𝐚𝐧𝐧𝐲𝐚 😊\n\n❝𝐎𝐦 𝐒𝐡𝐚𝐧𝐭𝐢, 𝐒𝐡𝐚𝐧𝐭𝐢, 𝐒𝐡𝐚𝐧𝐭𝐢, 𝐎𝐦❞"
+    };
+
+    // Menyimpan data teks asli agar tidak rusak saat dikirim ke tombol aksi
+    let dataPesanTamu = {};
+
+    function pilihTemplate(jenis, tombol) {
+        let teks = templates[jenis];
+        document.getElementById('boxPengantar').value = teks;
+        
+        let teksAsli = tombol.innerHTML;
+        tombol.innerHTML = "✓ Tersalin!";
+        tombol.style.opacity = "0.7";
+        
+        eksekusiSalinAman(teks, function() {
+            setTimeout(function() {
+                tombol.innerHTML = teksAsli;
+                tombol.style.opacity = "1";
+            }, 1500);
+        });
+    }
+
+    function saringKarakter(input) {
+        let kursor = input.selectionStart;
+        let teksAsli = input.value;
+        let teksBersih = teksAsli.replace(/[^a-zA-Z0-9\s&,\.\n]/g, '');
+        if (teksAsli !== teksBersih) {
+            input.value = teksBersih;
+            input.setSelectionRange(kursor - 1, kursor - 1);
+        }
+    }
+
+    function bikinDaftarTamu() {
+        const inputNama = document.getElementById('boxNama').value.trim();
+        const inputPengantar = document.getElementById('boxPengantar').value.trim();
+        const tempatTabel = document.getElementById('tempatTabel');
+
+        if (!inputNama) {
+            alert("Silakan masukkan nama tamu terlebih dahulu!");
+            return;
+        }
+
+        const listNama = inputNama.split('\n').map(n => n.trim()).filter(n => n !== "");
+        tempatTabel.innerHTML = "";
+        dataPesanTamu = {}; // Reset data penyimpanan lama
+
+        listNama.forEach((nama, urutan) => {
+            const no = urutan + 1;
+            const idTamu = "tamu_" + no;
+            
+            // Link website utama TRISAND Undangan Digital
+            const urlUndangan = "https://trisand-udt.github.io/AKMAL-VANESA/?to=" + encodeURIComponent(nama);
+            
+            let pesanAkhir = inputPengantar ? inputPengantar : "Halo [nama], berikut undangan Anda: [link]";
+            pesanAkhir = pesanAkhir.replace("[nama]", nama).replace("[link]", urlUndangan);
+
+            // Simpan teks asli ke dalam memori aplikasi agar aman dari error karakter
+            dataPesanTamu[idTamu] = {
+                linkOnly: urlUndangan,
+                teksLengkap: pesanAkhir
+            };
+
+            const linkWA = "https://api.whatsapp.com/send?phone=&text=%0A%0A%0D%0A" + encodeURIComponent(pesanAkhir);
+            const linkFB = "http://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(urlUndangan);
+
+            const barisbaru = document.createElement('tr');
+            barisbaru.innerHTML = `
+                <td>${no}</td>
+                <td style="text-align: left; font-weight: 700; color: #0f172a;">${nama}</td>
+                <td>
+                    <div class="action-group-cells">
+                        <a href="${linkWA}" target="_blank" class="btn-cell wa">WA</a>
+                        <a href="${linkFB}" target="_blank" class="btn-cell fb">FB</a>
+                        <button class="btn-cell link" onclick="aksiSalinTabel('${idTamu}', 'link', this)">Salin Link</button>
+                        <button class="btn-cell text" onclick="aksiSalinTabel('${idTamu}', 'teks', this)">Salin Teks</button>
+                        <button class="btn-cell del" onclick="hapusBarisTamu(this)">Hapus</button>
+                    </div>
+                </td>
+            `;
+            tempatTabel.appendChild(barisbaru);
+        });
+    }
+
+    // Fungsi pengambil data dari memori dan eksekusi salin dengan aman
+    function aksiSalinTabel(idTamu, jenis, tombol) {
+        if (!dataPesanTamu[idTamu]) return;
+        
+        let teksYangDisalin = (jenis === 'link') ? dataPesanTamu[idTamu].linkOnly : dataPesanTamu[idTamu].teksLengkap;
+        let teksAsliTombol = tombol.innerHTML;
+        
+        tombol.innerHTML = "✓";
+        tombol.style.backgroundColor = "#059669";
+        tombol.style.color = "#ffffff";
+        
+        eksekusiSalinAman(teksYangDisalin, function() {
+            setTimeout(function() {
+                tombol.innerHTML = teksAsliTombol;
+                tombol.style.backgroundColor = "";
+                tombol.style.color = "";
+            }, 1500);
+        });
+    }
+
+    // Metode jembatan dokumen bayangan yang kebal blokir browser HP lokal
+    function eksekusiSalinAman(teks, callback) {
+        var komponenTeks = document.createElement("textarea");
+        komponenTeks.value = teks;
+        komponenTeks.style.position = "fixed";
+        komponenTeks.style.left = "-9999px";
+        document.body.appendChild(komponenTeks);
+        komponenTeks.focus();
+        komponenTeks.select();
+        komponenTeks.setSelectionRange(0, 99999);
+
+        try {
+            document.execCommand("copy");
+        } catch (err) {
+            console.log("Gagal menyalin otomatis.");
+        }
+        document.body.removeChild(komponenTeks);
+        if (callback) callback();
+    }
+
+    function hapusBarisTamu(elemen) {
+        if(confirm("Apakah Anda yakin ingin menghapus nama tamu ini?")) {
+            elemen.closest('tr').remove();
+        }
+    }
+</script>
+</body>
+</html>
